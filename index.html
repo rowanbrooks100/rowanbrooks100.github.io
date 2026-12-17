@@ -1,198 +1,61 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rowan Brooks | Creative Director</title>
-    <meta name="description" content="Creative Director specializing in AI-powered brand strategy and video production.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
-            background: #0a0a0a;
-            color: #fafafa;
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 2rem;
-            position: relative;
-            overflow-x: hidden;
-        }
-
-        body::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background: 
-                radial-gradient(ellipse at 20% 20%, rgba(120, 80, 200, 0.15) 0%, transparent 50%),
-                radial-gradient(ellipse at 80% 30%, rgba(60, 140, 200, 0.12) 0%, transparent 45%),
-                radial-gradient(ellipse at 40% 80%, rgba(200, 80, 120, 0.1) 0%, transparent 50%),
-                radial-gradient(ellipse at 90% 80%, rgba(80, 180, 160, 0.08) 0%, transparent 45%);
-            z-index: 0;
-        }
-
-        .video-container {
-            border-radius: 16px;
-            overflow: hidden;
-            box-shadow: 
-                0 25px 50px -12px rgba(0, 0, 0, 0.5),
-                0 0 0 1px rgba(255, 255, 255, 0.05);
-            margin-bottom: 2rem;
-            transition: opacity 0.3s ease, transform 0.3s ease;
-        }
-
-        .video-container:hover {
-            transform: scale(1.02);
-        }
-
-        .video-container video {
-            display: block;
-            width: 160px;
-            height: auto;
-            border-radius: 16px;
-        }
-
-        .container {
-            position: relative;
-            z-index: 2;
-            max-width: 540px;
-            text-align: center;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-
-        .name {
-            font-size: 2.5rem;
-            font-weight: 600;
-            margin-bottom: 0.5rem;
-            letter-spacing: -0.02em;
-        }
-
-        .title {
-            font-size: 1.1rem;
-            color: #888;
-            font-weight: 400;
-            margin-bottom: 2rem;
-        }
-
-        .bio {
-            font-size: 1.1rem;
-            line-height: 1.7;
-            color: #ccc;
-            margin-bottom: 2.5rem;
-        }
-
-        .links {
-            display: flex;
-            gap: 1.5rem;
-            justify-content: center;
-            flex-wrap: wrap;
-        }
-
-        .links a {
-            color: #fafafa;
-            text-decoration: none;
-            font-size: 0.95rem;
-            font-weight: 500;
-            padding: 0.75rem 1.5rem;
-            border: 1px solid #333;
-            border-radius: 6px;
-            transition: all 0.2s ease;
-        }
-
-        .links a:hover {
-            background: #fafafa;
-            color: #0a0a0a;
-            border-color: #fafafa;
-        }
-
-        .links a.primary {
-            background: #fafafa;
-            color: #0a0a0a;
-            border-color: #fafafa;
-        }
-
-        .links a.primary:hover {
-            background: transparent;
-            color: #fafafa;
-        }
-
-        .status {
-            margin-top: 3rem;
-            font-size: 0.85rem;
-            color: #555;
-        }
-
-        .status span {
-            display: inline-block;
-            width: 8px;
-            height: 8px;
-            background: #22c55e;
-            border-radius: 50%;
-            margin-right: 0.5rem;
-            animation: pulse 2s infinite;
-        }
-
-        @keyframes pulse {
-            0%, 100% { opacity: 1; }
-            50% { opacity: 0.5; }
-        }
-
-        @media (max-width: 480px) {
-            .name {
-                font-size: 2rem;
-            }
-            .links {
-                flex-direction: column;
-                gap: 1rem;
-            }
-            .links a {
-                width: 100%;
-            }
-            .video-container video {
-                width: 120px;
-            }
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Rowan Brooks is a filmmaker, agency founder and creative leader working across brand, content and AI-enabled production.">
+<title>Rowan Brooks | Founder &amp; Creative Leader</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#111113;--panel:#19191d;--text:#f6f3ed;--muted:#b7b5bc;--quiet:#99969f;--line:#36343d;--accent:#f1e2be;--radius:8px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:30px}body{margin:0;background:var(--bg);color:var(--text);font:300 16px/1.65 'Sora',Arial,sans-serif;-webkit-font-smoothing:antialiased}h1,h2,h3,p,figure,ul{margin:0}a{color:inherit;text-decoration:none}button,a{-webkit-tap-highlight-color:transparent}a:focus-visible{outline:2px solid var(--accent);outline-offset:6px}::selection{background:var(--accent);color:var(--bg)}img{display:block;max-width:100%}em{font-style:italic}.shell{width:min(1200px,calc(100% - 96px));margin:auto}.skip{position:absolute;left:20px;top:-100px;z-index:4;background:var(--text);color:var(--bg);padding:10px 18px}.skip:focus{top:15px}.label{font-size:11px;letter-spacing:.13em;text-transform:uppercase;font-weight:300;color:var(--quiet)}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:30px;padding:29px 0;border-bottom:1px solid var(--line)}.header-quote{margin:0;max-width:700px;font-size:13px;line-height:1.6;color:var(--muted)}.quote-attribution{margin-top:5px;font-size:11px;color:var(--quiet)}.header-quote cite{font-style:normal}.topbar nav{display:flex;flex-shrink:0;gap:28px;font-size:13px;color:var(--muted)}.topbar a:hover{color:#fff}
+.hero-portrait{width:144px;height:172px;overflow:hidden;border-radius:var(--radius);margin-bottom:27px;background:#29262d}.hero-portrait img{width:100%;height:100%;object-fit:cover;object-position:66% top;transform:scale(1.6);transform-origin:66% top}
+.hero{display:grid;grid-template-columns:1.08fr 1fr;gap:70px;align-items:center;padding:65px 0 68px}.hero .label{color:#d8d8d8;margin-bottom:17px}.hero h1{font-size:clamp(48px,5.4vw,72px);line-height:1.06;font-weight:300;letter-spacing:-.055em}.hero-role{font-size:19px;color:var(--muted);margin-top:17px;line-height:1.4}.welcome{margin-top:33px}.welcome h2{font-size:21px;line-height:1.4;font-weight:300;letter-spacing:-.02em;margin-bottom:17px}.welcome p{font-size:16px;line-height:1.85;color:var(--muted)}.welcome p+p{margin-top:17px}.actions{display:flex;flex-wrap:wrap;align-items:baseline;gap:12px 24px;margin-top:29px}.actions>a{display:inline-block;font-size:13px;line-height:1.65;color:#d8d8d8;white-space:nowrap;text-decoration:underline;text-decoration-color:#716d76;text-underline-offset:5px}.actions>a:hover{color:var(--text);text-decoration-color:var(--text)}.hero-work{position:relative;align-self:stretch;min-height:590px;background:#29262d;border-radius:var(--radius);overflow:hidden}.hero-work a{display:block;height:100%}.hero-work img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:69% center;transition:transform .5s ease}.hero-work a:hover img{transform:scale(1.025)}.hero-work::after{content:'';position:absolute;inset:50% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.76));pointer-events:none}.hero-caption{pointer-events:none;position:absolute;z-index:1;left:25px;right:25px;bottom:24px;display:flex;justify-content:space-between;align-items:end;gap:16px}.hero-caption small{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:#e2dce4}.hero-caption strong{display:block;font-size:24px;font-weight:300;letter-spacing:-.03em;line-height:1.3;margin-top:5px}.hero-caption .arrow{font-size:26px}.hero-caption a{height:auto}
+.section-heading{display:flex;justify-content:space-between;gap:36px;align-items:end;margin-bottom:30px}.section-heading h2{font-size:34px;line-height:1.2;font-weight:300;letter-spacing:-.035em;margin-top:10px}.section-heading p{max-width:360px;color:var(--muted);font-size:14px}.text-link{font-size:13px;white-space:nowrap;border-bottom:1px solid #716d76;padding-bottom:4px}.text-link:hover{border-color:var(--text)}.work-section{border-top:1px solid var(--line);padding:49px 0 64px}.work-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}.work-card{display:block;min-width:0}.work-image{overflow:hidden;border-radius:var(--radius);background:#242228}.work-image img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;transition:transform .4s ease}.work-card:hover img{transform:scale(1.035)}.work-card h3{font-size:20px;font-weight:300;letter-spacing:-.025em;margin-top:16px;display:flex;justify-content:space-between;gap:15px}.work-card h3 span{font-size:18px;color:var(--quiet)}.work-card p{font-size:13px;color:var(--muted);margin-top:4px}.work-note{color:var(--quiet);font-size:11px;margin-top:22px}
+.on-air{border-top:1px solid var(--line);padding:49px 0 63px}.media-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.media-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:30px;display:flex;flex-direction:column}.media-thumbnail{display:block;flex:0 0 auto;overflow:hidden;margin:-30px -30px 26px;border-radius:7px 7px 0 0}.media-thumbnail img{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#111113}.media-card .label{color:var(--accent)}.media-card h3{font-size:36px;line-height:1.12;letter-spacing:-.04em;font-weight:300;margin:20px 0}.media-card p{font-size:14px;color:var(--muted);max-width:440px}.media-card .text-link{align-self:flex-start;margin-top:25px}.media-card p+.text-link{margin-top:auto;padding-top:26px}.media-card.watching{background:linear-gradient(130deg,#252231,#19191d)}.media-card.using{background:linear-gradient(130deg,#202b29,#19191d)}
+.resume{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:85px;border-top:1px solid var(--line);padding:49px 0 65px}.resume .section-heading{margin-bottom:36px}.job{padding-bottom:26px;margin-bottom:26px;border-bottom:1px solid var(--line)}.job:last-child{border:0;margin:0;padding:0}.job-heading{display:flex;justify-content:space-between;align-items:baseline;gap:20px;margin-bottom:7px}.job h3{font-size:21px;font-weight:300;letter-spacing:-.025em;line-height:1.35}.dates{color:var(--quiet);font-size:12px;white-space:nowrap}.job-role{font-size:13px;margin-bottom:11px}.job-copy{font-size:14px;line-height:1.85;color:var(--muted)}.side-block+.side-block{margin-top:37px}.side-block h3{font-size:11px;font-weight:300;letter-spacing:.12em;text-transform:uppercase;color:var(--quiet);margin-bottom:20px}.focus-list{list-style:none;padding:0;font-size:14px;color:var(--muted)}.focus-list li+li{margin-top:12px}.side-copy{font-size:14px;line-height:1.85;color:var(--muted)}.side-copy strong{display:block;font-weight:300;color:var(--text);margin-bottom:6px}.side-intro{font-size:23px;line-height:1.5;letter-spacing:-.02em;color:var(--text);padding-top:3px;margin-bottom:33px}.resume aside{padding-top:0}.earlier{color:var(--muted);font-size:13px;line-height:1.8;margin-top:30px;padding-top:24px;border-top:1px solid var(--line)}.earlier strong{display:block;color:var(--text);font-weight:300;margin-bottom:6px}
+footer{border-top:1px solid var(--line);padding:44px 0 28px}.contact-row{display:flex;justify-content:space-between;align-items:end;gap:30px}.contact-row h2{font-size:32px;line-height:1.25;font-weight:300;letter-spacing:-.035em;max-width:560px}.contact-row p{font-size:14px;color:var(--muted);margin-top:15px}.contact-email{font-size:17px;white-space:nowrap;border-bottom:1px solid #716d76;padding-bottom:4px}.footer-bottom{display:flex;justify-content:space-between;gap:25px;margin-top:48px;font-size:11px;color:var(--quiet)}
+@media(min-width:1450px){.hero{gap:85px}.welcome p{font-size:17px}}
+@media(max-width:1050px){.shell{width:calc(100% - 64px)}.hero{gap:38px}.hero-work{min-height:610px}.hero h1{font-size:55px}.welcome p{font-size:15px}.hero-role{font-size:17px}.resume{gap:45px;grid-template-columns:minmax(0,1fr) 230px}.work-grid{gap:20px}.work-image img{aspect-ratio:1}.contact-row h2{max-width:430px;font-size:28px}}
+@media(max-width:760px){.shell{width:calc(100% - 44px)}.topbar{padding:23px 0;gap:18px;align-items:flex-start;flex-direction:column}.topbar nav{gap:17px;font-size:12px}.topbar .nav-experience{display:none}.hero{grid-template-columns:1fr;padding:43px 0 42px;gap:34px}.hero-portrait{width:112px;height:134px;margin-bottom:24px}.hero h1{font-size:46px}.hero .label{font-size:10px;margin-bottom:14px}.hero-role{font-size:18px;margin-top:14px}.welcome{margin-top:27px}.welcome h2{font-size:20px}.welcome p{font-size:15px;line-height:1.85}.welcome p+p{margin-top:15px}.actions{margin-top:25px;gap:12px 20px}.hero-work{min-height:0;aspect-ratio:4/3}.hero-work img{object-position:65% center}.hero-caption{left:20px;right:20px;bottom:19px}.hero-caption strong{font-size:23px}.section-heading{display:block;margin-bottom:25px}.section-heading h2{font-size:29px}.section-heading p{margin-top:16px}.section-heading>.text-link{display:inline-block;margin-top:18px}.work-section,.on-air{padding:35px 0 42px}.work-grid{grid-template-columns:1fr;gap:30px}.work-image img{aspect-ratio:4/3}.work-card h3{margin-top:12px}.work-note{margin-top:22px}.media-grid{grid-template-columns:1fr;gap:18px}.media-card{padding:25px}.media-thumbnail{margin:-25px -25px 24px}.media-card h3{font-size:33px;margin:17px 0}.media-card p{font-size:14px}.resume{grid-template-columns:1fr;gap:35px;padding:35px 0 43px}.resume .section-heading{margin-bottom:27px}.job{margin-bottom:23px;padding-bottom:23px}.job h3{font-size:20px}.dates{font-size:11px}.job-copy{font-size:14px}.resume aside{padding-top:28px;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:28px}.side-intro{grid-column:1/-1;margin:0;font-size:22px;max-width:300px}.side-block+.side-block{margin-top:0}.focus-list,.side-copy{font-size:13px}.side-block h3{margin-bottom:17px}.earlier{margin-top:25px}.contact-row{display:block}.contact-row h2{font-size:27px}.contact-row p{margin-top:14px}.contact-email{display:inline-block;margin-top:26px;font-size:16px}footer{padding:34px 0 26px}.footer-bottom{margin-top:36px;flex-wrap:wrap;gap:18px}}
+@media(max-width:360px){.hero h1{font-size:40px}.topbar nav{gap:13px}.resume aside{grid-template-columns:1fr}.side-intro{grid-column:auto}.job-heading{display:block}.dates{display:block;margin-top:4px}.hero-work{aspect-ratio:1}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
 </head>
 <body>
-    <div class="container">
-        <div class="video-container">
-            <video autoplay loop muted playsinline>
-                <source src="hero-video.mp4" type="video/mp4">
-            </video>
-        </div>
-        
-        <h1 class="name">Rowan Brooks</h1>
-        <p class="title">Creative Director</p>
-        
-        <p class="bio">
-            15 years in advertising. Now building at the intersection of AI and creative strategy — video production systems, brand automation tools, and open-source frameworks.
-        </p>
-
-        <div class="links">
-            <a href="https://lemonade.rowanbrooks.co" class="primary">Lemonade portfolio</a>
-            <a href="mailto:hello@rowanbrooks.co" class="primary">Get in Touch</a>
-            <a href="https://github.com/rowanbrooks100">GitHub</a>
-            <a href="https://linkedin.com/in/rowanbrooks">LinkedIn</a>
-        </div>
-
-        <p class="status">
-            <span></span> Available for select projects
-        </p>
-    </div>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<header class="topbar"><blockquote class="header-quote"><p>“We all want to help one another. Human beings are like that.”</p><p class="quote-attribution">— Charlie Chaplin, <cite>The Great Dictator</cite> (1940)</p></blockquote><nav aria-label="Main navigation"><a href="mailto:hello@rowanbrooks.co">Hit me up</a></nav></header>
+<main id="main">
+<section class="hero" id="top" aria-labelledby="name">
+  <div class="hero-copy"><figure class="hero-portrait"><img src="assets/portrait/rowan-brooks.webp" alt="Portrait of Rowan Brooks" width="1360" height="2048" decoding="async"></figure><h1 id="name">Rowan Brooks</h1><p class="hero-role">Founder &amp; creative leader</p>
+    <div class="welcome"><h2>Welcome, and thanks for stopping by</h2><p>I'm a creative executive looking for my next leadership home. I bring a founder's grit, a community builder's instinct and a creative director's eye to brand building.</p><p>I love to chat about creative leadership, AI's risks &amp; rewards, parenting, record collecting... HMU 🙏🏻.</p></div>
+    <div class="actions"><a href="mailto:hello@rowanbrooks.co">Hit me up</a><a href="assets/documents/Rowan-Brooks-Resume.pdf" download="Rowan-Brooks-Resume.pdf">Resume PDF</a><a href="https://www.linkedin.com/in/rowanbrooks/">LinkedIn</a><a href="https://lemonade.rowanbrooks.co/">Lemonade portfolio</a></div>
+  </div>
+  <figure class="hero-work"><a href="https://lemonade.rowanbrooks.co/manta" aria-label="View the Manta Comics case study"><img src="assets/selected-work/manta-times-square.jpg" alt="Under the Oak Tree artwork on a Times Square billboard for Manta" width="1600" height="900" fetchpriority="high"></a><figcaption class="hero-caption"><div><small>Selected work / Lemonade</small><strong>Manta Comics</strong></div><span class="arrow" aria-hidden="true">↗</span></figcaption></figure>
+</section>
+<section class="work-section" id="work" aria-labelledby="work-title"><div class="section-heading"><div><p class="label">Selected work</p><h2 id="work-title">Building communities around brands</h2></div></div>
+  <div class="work-grid">
+    <a class="work-card" href="https://lemonade.rowanbrooks.co/free-fire"><div class="work-image"><img src="assets/selected-work/free-fire.jpg" alt="Free Fire character in a bright yellow jacket" width="2499" height="1302" loading="lazy" style="object-position:76% top"></div><h3>Garena Free Fire <span aria-hidden="true">↗</span></h3><p>Creator partnerships &amp; US launch</p></a>
+    <a class="work-card" href="https://lemonade.rowanbrooks.co/imax"><div class="work-image"><img src="assets/selected-work/imax.jpg" alt="Motorcycle scene used in IMAX campaign imagery" width="2456" height="1381" loading="lazy" style="object-position:55% 35%"></div><h3>IMAX <span aria-hidden="true">↗</span></h3><p>Entertainment &amp; social</p></a>
+    <a class="work-card" href="https://lemonade.rowanbrooks.co/slingtv"><div class="work-image"><img src="assets/selected-work/sling-tv.jpg" alt="The Bachelorette key art featuring a woman in a red gown surrounded by roses" width="1920" height="1080" loading="lazy" style="object-position:75% center"></div><h3>Sling TV <span aria-hidden="true">↗</span></h3><p>Social acquisition</p></a>
+  </div>
+</section>
+<section class="on-air" id="on-air" aria-labelledby="on-air-title"><div class="section-heading"><div><p class="label">On air</p><h2 id="on-air-title">Exploring AI in public</h2></div></div><div class="media-grid">
+  <article class="media-card using"><a class="media-thumbnail" href="https://aiworthusing.com/" aria-label="Explore the AI Worth Using podcast"><img src="assets/shows/ai-worth-using.png" alt="AI Worth Using podcast artwork" width="1672" height="941" loading="lazy"></a><p class="label">Producer · YouTube, Apple Podcasts, Spotify</p><h3>AI Worth Using</h3><p>I produce the podcast with GitHub co-founder Tom Preston-Werner and Plow founder Sam Odio, exploring the AI tools and workflows people are putting to work.</p><a class="text-link" href="https://aiworthusing.com/">Explore the show ↗</a></article>
+  <article class="media-card watching"><a class="media-thumbnail" href="https://www.instagram.com/rowanbrooks.co/" aria-label="Watch AI Worth Watching on Instagram"><img src="assets/shows/ai-worth-watching.png" alt="AI Worth Watching show artwork" width="1672" height="941" loading="lazy"></a><p class="label">Creator &amp; host · TikTok, Instagram</p><h3>AI Worth Watching</h3><p>My sister show: a daily round-up of AI news, ideas and things worth keeping an eye on. I’m learning in public, so you can learn along with me.</p><a class="text-link" href="https://www.instagram.com/rowanbrooks.co/">Watch on Instagram ↗</a></article>
+</div></section>
+<section class="resume" id="experience" aria-labelledby="experience-title"><div><div class="section-heading"><div><p class="label">Career highlights</p><h2 id="experience-title">Built teams, brands and businesses</h2></div></div>
+  <article class="job"><div class="job-heading"><h3>Plow</h3><p class="dates">2026</p></div><p class="job-role">Creative Director</p><p class="job-copy">Creative work across film, social and editorial for an AI startup. Executive produced <em>AI Worth Using</em> and ran builder hackathons with the OpenClaw Foundation and AgentCribs.</p></article>
+  <article class="job"><div class="job-heading"><h3>Lemonade, acquired by Hawke Media</h3><p class="dates">2018–2026</p></div><p class="job-role">Chief Creative Director &amp; Co-founder</p><p class="job-copy">Co-founded and grew the agency to 25 people and $7M+ in annual revenue, then sold it to Hawke Media in 2024. Led creative for brands including Disney, Manta Comics, Garena Free Fire, IMAX and Sling.</p></article>
+  <article class="job"><div class="job-heading"><h3>Evolve Media</h3><p class="dates">2014–2018</p></div><p class="job-role">Senior Producing Director</p><p class="job-copy">Developed commercial work from the initial pitch through writing, direction and production.</p></article>
+  <p class="earlier"><strong>Before the agencies</strong>Independent films at Tribeca, Clermont-Ferrand and BFI London. Earlier, an Equity and SAG actor.</p>
+</div><aside aria-label="Capabilities and education"><p class="side-intro">15 years making brands feel human</p><section class="side-block"><h3>What I bring</h3><ul class="focus-list"><li>Brand strategy &amp; positioning</li><li>Integrated campaigns &amp; content</li><li>Creative teams &amp; operations</li><li>AI-enabled production</li><li>Community-led growth</li><li>Agency M&amp;A &amp; integration</li></ul></section><section class="side-block"><h3>Education</h3><p class="side-copy"><strong>Oxford School of Drama</strong>BA, Drama · UK</p></section></aside></section>
+</main>
+<footer id="contact"><div class="contact-row"><div><h2>I’m looking for my next great team.<br>Could it be yours?</h2></div><a class="contact-email" href="mailto:hello@rowanbrooks.co">hello@rowanbrooks.co ↗</a></div><div class="footer-bottom"><p>© 2026 Rowan Brooks · Chicago</p></div></footer>
+</div>
 </body>
 </html>
