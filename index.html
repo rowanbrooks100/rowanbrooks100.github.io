@@ -3,17 +3,63 @@
 *{box-sizing:border-box}body{margin:0;background:#111210;color:#f5f2e9;font:17px/1.5 "Helvetica Neue",Arial,sans-serif;--hot:#ffed00}a{color:inherit;text-decoration:none}a:hover,button:hover{color:var(--hot)}header,nav,.row,.links,footer{display:flex;align-items:center;justify-content:space-between}header,main,footer{width:90%;max-width:1680px;margin:auto}header{padding:21px 0;border-bottom:1px solid #444;font-size:16px}nav,.links{gap:2em}b{letter-spacing:-.1em;font-size:32px;line-height:1}i{color:var(--hot);font-style:normal}header>a:last-child,.line{border-bottom:1px solid var(--hot);padding-bottom:3px}.intro,.split{display:grid;grid-template-columns:56% 39%;justify-content:space-between;align-items:center}.intro{padding:4.4vw 0}h1,h2,h3,p{margin:0}h1,h2,h3{font-weight:500;line-height:1;letter-spacing:-.065em}h1{font-size:min(7.45vw,152px)}.role{font-size:clamp(20px,2.04vw,40px);letter-spacing:-.035em;margin-top:12px}.bio{font-size:clamp(17px,1.48vw,28px);line-height:1.35;letter-spacing:-.02em}.links{justify-content:start;font-size:16px;margin-top:21px}img{display:block;width:100%;object-fit:cover}.stage{position:relative;display:block;overflow:hidden}.stage img{height:clamp(370px,37vw,780px);object-position:50% 24%;transition:transform .6s}.stage:hover img{transform:scale(1.02)}.stage:after{content:'';position:absolute;inset:45% 0 0;background:linear-gradient(transparent,#000c)}.caption{position:absolute;bottom:7%;left:3%;z-index:1;color:white}.caption strong{display:block;font-size:clamp(38px,4vw,82px);letter-spacing:-.055em;line-height:1.15}.row{gap:8px;margin-top:14px}button{flex:1;text-align:left;font:inherit;color:#b8b8b2;cursor:pointer;background:none;padding:13px 0;border:0;border-top:2px solid #484944}button[aria-pressed=true]{border-color:var(--hot);color:white}section{margin:8vw 0}h2{font-size:clamp(48px,6vw,116px)}.split p,.story p{font-size:clamp(19px,1.65vw,32px);letter-spacing:-.025em;margin:22px 0;max-width:39em}.paper{background:#eeeae1;color:#161714;padding:7vw 5%;margin:8vw 0}.numbers{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #aaa;margin-top:5vw;padding-top:3vw}.numbers strong{display:block;font-size:7vw;letter-spacing:-.075em;line-height:1.15;font-weight:500}.pair{display:grid;grid-template-columns:1fr 1fr;gap:3vw;margin-top:3vw}.pair img{aspect-ratio:16/9}h3{font-size:clamp(30px,3vw,60px);margin:22px 0 12px}.pair p{max-width:46ch;color:#c8c7bf}.story{border-top:1px solid #444;padding-top:7vw;grid-template-columns:36% 55%}.story img{filter:grayscale(1);aspect-ratio:4/5;object-position:top}.end{border-top:1px solid #444;padding-top:6vw}.end a{display:inline-block;margin-top:30px;font-size:clamp(24px,3vw,70px);letter-spacing:-.045em}footer{padding:24px 0;border-top:1px solid #444;color:#ccc;font-size:15px}
 @media(max-width:760px){header,nav,.links{font-size:14px;gap:16px}nav a:last-child{display:none}b{font-size:24px}.intro,.split,.pair{display:block}.intro{padding:36px 0 28px}h1{font-size:14.4vw}.role{font-size:5vw;margin:6px 0 22px}.links{margin-top:16px}.stage img{height:85vw}.caption{left:6%;font-size:14px}button{font-size:13px}button:nth-child(2){flex:1.5}.row{gap:5px}section,.paper{margin:60px 0}.paper{padding:48px 5%}.numbers{font-size:13px;gap:12px;padding-top:20px;margin-top:35px}.numbers strong{font-size:9vw}.pair img,.story h2{margin-top:36px}.story img{width:70%}.story,.end{padding-top:45px}footer{font-size:13px;flex-wrap:wrap;gap:15px}}
 @media(prefers-reduced-motion:reduce){.stage img{transition:none}}
-.paper a:hover{color:#111;background:var(--hot)}header>a:last-child{background:var(--hot);color:#111;padding:7px 14px;border:0}header>a:last-child:hover{background:white}.pair h3:after{content:" ↗";color:var(--hot)}button[aria-pressed=true]{color:var(--hot)}.paper .line{border-bottom-width:4px}</style>
-<header><a href="#" aria-label="Rowan Brooks"><b>RB<i>.</i></b></a><nav><a href="#work">Work</a><a href="#about">About</a><a href="#now">Now</a></nav><a href="mailto:hello@rowanbrooks.co">Let’s talk ↗</a></header>
-<main><div class=intro><div><h1>Rowan Brooks<i>.</i></h1><div class=role>Creative director, founder & filmmaker</div></div><div class=bio>I co-founded Lemonade, grew it to $7M+ in annual revenue and sold it to Hawke Media. Now I’m looking for my next team to lead.<div class=links><a class=line href="#work">Selected work ↓</a><a href="assets/documents/Rowan-Brooks-Resume.pdf?v=f4672b1f68">Résumé ↗</a></div></div>
+.paper a:hover{color:#111;background:var(--hot)}header>a:last-child{background:var(--hot);color:#111;padding:7px 14px;border:0}header>a:last-child:hover{background:white}.pair h3:after{content:" ↗";color:var(--hot)}button[aria-pressed=true]{color:var(--hot)}.paper .line{border-bottom-width:4px}dialog{width:min(410px,92vw);padding:28px;background:#181917;color:#faf9f5;border:1px solid #555}dialog::backdrop{background:#000b}dialog h2{font-size:36px}dialog p{margin:10px 0}dialog p:empty{margin:0}.contact-dialog-actions{display:grid;gap:10px;margin-top:22px}dialog button,dialog a{display:block;text-align:center;padding:10px;border:1px solid #666;font:inherit}dialog a:first-child{background:var(--hot);color:#111}dialog form button{width:100%;border:none;margin-top:12px;padding-bottom:0}</style>
+<header><a href="#" aria-label="Rowan Brooks"><svg aria-hidden="true" viewBox="0 0 32 40" width="30" height="36" style="display:block"><path fill="#ffed00" d="M17 1H30L18 16L2 23Z"/><path fill="#fff" d="M18 16H30L8 39L14 23H2Z"/></svg></a><nav><a href="#work">Work</a><a href="#about">About</a><a href="#now">Now</a></nav><a data-contact href="mailto:hello@rowanbrooks.co">Let’s talk ↗</a></header>
+<main><div class=intro><div><h1>Rowan Brooks<i>.</i></h1><div class=role>Creative director, founder & filmmaker</div></div><div class=bio>I co-founded Lemonade, grew it to $7M+ in annual revenue and sold it to Hawke Media. Now I’m looking for my next team to lead.<div class=links><a class=line href="#work">Selected work ↓</a><a download="Rowan-Brooks-Resume.pdf" href="assets/documents/Rowan-Brooks-Resume.pdf?v=squares10">Résumé ↓</a></div></div>
 </div><div id=work><a class=stage id=feature href="https://lemonade.rowanbrooks.co/imax"><img id=still src="assets/selected-work/imax.jpg" alt="IMAX motorcycle scene"><div class=caption aria-live=polite><strong id=client>IMAX ↗</strong><span id=detail>Entertainment & social</span></div></a>
 <div class=row aria-label="Select campaign"><button aria-pressed=true>IMAX</button><button>Manta Comics</button><button>Free Fire</button><button>Sling TV</button></div></div></main>
 <section class=paper><main><div class=split><h2>Building<br>Lemonade.</h2><div><p>In 2018, I co-founded Lemonade. We grew into a team of 25, creating campaigns for Disney, IMAX and Garena. In 2024, we sold the agency to Hawke Media.</p><a class=line href="https://lemonade.rowanbrooks.co/">Explore the agency portfolio ↗</a></div></div><div class=numbers><div><strong>$7M+</strong>Annual revenue</div><div><strong>25</strong>People on the team</div><div><strong>2024</strong>Acquired by Hawke Media</div></div></main></section>
 <main><section id=now><h2>What I’m exploring now<i>.</i></h2><div class=pair><a href="https://aiworthusing.com/"><img src="assets/shows/ai-worth-using-thumbnail.jpg" alt=""><h3>AI Worth Using</h3><p>I’m the Executive Producer of AI Worth Using at Plow. On the show, GitHub co-founder Tom Preston-Werner and Plow founder Sam Odio explore how developers actually use AI.</p></a><a href="https://www.instagram.com/rowanbrooks.co/"><img src="assets/shows/ai-worth-watching-thumbnail.jpg" alt=""><h3>AI Worth Watching</h3><p>My daily roundup of AI news and ideas. I’m learning in public, so you can learn along with me.</p></a></div></section>
-<section class="split story" id=about><img src="assets/portrait/rowan-brooks-hero.jpg" alt="Rowan Brooks"><div><h2>Before the agency.</h2><p>I trained at the Oxford School of Drama and started out as an actor. My independent films screened at Tribeca, Clermont-Ferrand and BFI London.</p><p>These days, I lead creative at Plow. I’m always up for talking about parenting, collecting records or what AI means for creative people.</p><a class=line href="https://www.linkedin.com/in/rowanbrooks/">Find me on LinkedIn ↗</a></div></section>
-<section class=end><h2>I’m looking for my next<br>great team. Could it be yours<i>?</i></h2><a class=line href="mailto:hello@rowanbrooks.co">hello@rowanbrooks.co ↗</a></section><footer>© Rowan Brooks 2026 <span>Chicago · Remote / Hybrid</span><a href="#">Back to top ↑</a></footer></main>
+<section class="split story" id=about><img src="assets/portrait/rowan-brooks.png" alt="Rowan Brooks"><div><h2>Before the agency.</h2><p>I trained at the Oxford School of Drama and started out as an actor. My independent films screened at Tribeca, Clermont-Ferrand and BFI London.</p><p>These days, I lead creative at Plow. I’m always up for talking about parenting, collecting records or what AI means for creative people.</p><a class=line href="https://www.linkedin.com/in/rowanbrooks/">Find me on LinkedIn ↗</a></div></section>
+<section class=end><h2>I’m looking for my next<br>great team. Could it be yours<i>?</i></h2><a data-contact class=line href="mailto:hello@rowanbrooks.co">hello@rowanbrooks.co ↗</a></section><footer>© Rowan Brooks 2026 <span>Chicago · Remote / Hybrid</span><a href="#">Back to top ↑</a></footer></main>
 <script>
 const projects=[['assets/selected-work/imax.jpg','imax','IMAX','Entertainment & social','50% 24%'],['assets/selected-work/manta-times-square.jpg','manta','Manta Comics','Webcomic launch & fan community','65% 50%'],['assets/selected-work/free-fire.jpg','free-fire','Garena Free Fire','Creator partnerships & US launch','76% 15%'],['assets/selected-work/sling-tv.jpg','slingtv','Sling TV','Social acquisition','75% 35%']];
-const buttons=document.querySelectorAll('button');
+const buttons=document.querySelectorAll('#work button');
 buttons.forEach((b,n)=>{b.onclick=()=>{const [pic,url,name,desc,pos]=projects[n];still.src=pic;still.alt=name+' campaign';still.style.objectPosition=pos;feature.href='https://lemonade.rowanbrooks.co/'+url;client.textContent=name+' ↗';detail.textContent=desc;buttons.forEach(t=>t.setAttribute('aria-pressed',t===b))};b.setAttribute('aria-pressed',n===0)})
+</script><dialog id="contact-options" class="contact-dialog" aria-labelledby="contact-title" aria-describedby="contact-address">
+  <h2 id="contact-title">Email Rowan</h2>
+  <p id="contact-address">hello@rowanbrooks.co</p>
+  <div class="contact-dialog-actions">
+    <a href="mailto:hello@rowanbrooks.co">Open email app</a>
+    <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=hello%40rowanbrooks.co" target="_blank" rel="noopener">Compose in Gmail</a>
+    <button type="button" hidden>Copy email</button>
+  </div>
+  <p role="status"></p>
+  <form method="dialog"><button autofocus>Close</button></form>
+</dialog>
+<script>
+(() => {
+  const dialog = document.getElementById('contact-options');
+  if (!dialog.showModal) return;
+
+  const address = document.getElementById('contact-address');
+  const copy = dialog.querySelector('button[type="button"]');
+  const status = dialog.querySelector('[role="status"]');
+
+  document.querySelectorAll('a[data-contact]').forEach(link => {
+    link.setAttribute('aria-haspopup', 'dialog');
+    link.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      status.textContent = '';
+      link.focus({ preventScroll: true });
+      dialog.showModal();
+    });
+  });
+
+  copy.hidden = false;
+  copy.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(address.textContent);
+      status.textContent = 'Email address copied.';
+    } catch {
+      const range = document.createRange();
+      range.selectNodeContents(address);
+      const selection = window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      status.textContent = 'Use your device’s copy command to copy the selected address.';
+    }
+  });
+})();
 </script></html>
